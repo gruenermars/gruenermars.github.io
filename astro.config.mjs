@@ -30,6 +30,7 @@ export default defineConfig({
 			],
 			components: {
 				SiteTitle: './src/components/starlight/SiteTitle.astro',
+				SocialIcons: './src/components/starlight/SocialIcons.astro',
 				ThemeProvider: './src/components/starlight/ThemeProvider.astro',
 				Footer: './src/components/starlight/Footer.astro',
 			},
