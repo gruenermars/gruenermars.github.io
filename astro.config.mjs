@@ -17,6 +17,7 @@ export default defineConfig({
 					label: 'Projekte: Haar',
 					items: [
 						{ label: 'Landwirtschaftsflächen', slug: 'projekte/haar-landwirtschaft' },
+						{ label: 'Böden & Wasserschutzgebiete', slug: 'projekte/haar-boeden-wsg' },
 					],
 				},
 				{ label: 'Datenquellen und Methodik', slug: 'methodik' },
