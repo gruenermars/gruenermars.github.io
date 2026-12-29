@@ -2,24 +2,25 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
-// https://astro.build/config
 export default defineConfig({
+	site: 'https://gruenermars.github.io',
 	integrations: [
 		starlight({
-			title: 'My Docs',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
+			title: 'Grüner Mars',
+			social: [
+				{ icon: 'github', label: 'GitHub', href: 'https://github.com/gruenermars' },
+			],
+			customCss: ['./src/styles/custom.css'],
 			sidebar: [
+				{ label: 'Home', link: '/' },
 				{
-					label: 'Guides',
+					label: 'Projekte: Haar',
 					items: [
-						// Each item here is one entry in the navigation menu.
-						{ label: 'Example Guide', slug: 'guides/example' },
+						{ label: 'Landwirtschaftsflächen', slug: 'projekte/haar-landwirtschaft' },
 					],
 				},
-				{
-					label: 'Reference',
-					items: [{ autogenerate: { directory: 'reference' } }],
-				},
+				{ label: 'Datenquellen und Methodik', slug: 'methodik' },
+				{ label: 'Kontakt', slug: 'ueber-mich' },
 			],
 		}),
 	],
