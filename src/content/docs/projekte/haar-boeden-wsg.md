@@ -16,13 +16,15 @@ Diese Karte verknüpft die landwirtschaftlichen Nutzflächen der Stadt Haar (Ack
 | Kartiereinheit | Räumliche Lage | Beschreibung |
 | :--- | :--- | :--- |
 | **22b** | Dominant im Gemeindegebiet | Braunerde und Parabraunerde aus kiesführendem Lehm über Schotter |
-| **18a** | Zentral / Süd-Mitte | (Acker-)Pararendzina aus Carbonatsandkies/-schluffkies (Schotter) |
+| **18a** | Zentral / Süd-Mitte | (Acker-)Pararendzina aus Carbonatsandkies oder -schluffkies (Schotter) |
 | **22a** | Kleiner Anteil im Norden | Kleinere Bodenkartiereinheit im nördlichen Gemeindegebiet |
 | **Grau** | Siedlungsbereiche | Siedlungsfläche / nicht kartiert |
 
-## Wasserschutzgebiete und landwirtschaftliche Relevanz
+## Wasserschutzgebiete und methodische Einordnung
 
-Im Südosten des Gemeindegebiets (Richtung Grasbrunn) reicht ein festgesetztes **Trinkwasserschutzgebiet** in das Stadtgebiet von Haar hinein; weitere großflächige Schutzgebiete schließen südwestlich Richtung Putzbrunn an. Für die ackerbauliche Nutzung in und nahe diesen Zonen gelten besondere Anforderungen an Düngung und Pflanzenschutz, insbesondere auf den durchlässigen Schotterböden der Münchner Schotterebene.
+Im Südosten des Gemeindegebiets (Richtung Grasbrunn) reicht ein festgesetztes **Trinkwasserschutzgebiet** in das Stadtgebiet von Haar hinein; weitere großflächige Schutzgebiete schließen südwestlich Richtung Putzbrunn an.
+
+**Methodische Einschränkung:** Diese Darstellung ist ein informatives räumliches Screening. Sie ersetzt weder eine behördliche Prüfung geltender Vorschriften und verbindlicher Abgrenzungen noch eine qualifizierte agronomische oder hydrogeologische Fachberatung.
 
 ## Datenquellen
 

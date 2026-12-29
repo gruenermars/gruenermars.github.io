@@ -1,13 +1,64 @@
-/* Light theme */
-:root[data-theme='light'] {
-    --sl-color-accent-low: #dff0d8;
-    --sl-color-accent: #1d6f00;
-    --sl-color-accent-high: #144e00;
+/* Local typography and emerald/terracotta palette aligned with the homepage */
+:root {
+	--sl-font: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	--sl-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+	--gm-mars-accent: #E05A3A;
 }
 
-/* Dark theme */
+/* Light theme (default) */
+:root[data-theme='light'] {
+	--sl-color-accent-low: #D1FAE5;
+	--sl-color-accent: #059669;
+	--sl-color-accent-high: #047857;
+	--sl-color-white: #0F172A;
+	--sl-color-gray-1: #1E293B;
+	--sl-color-gray-2: #475569;
+	--sl-color-gray-3: #64748B;
+	--sl-color-gray-4: #94A3B8;
+	--sl-color-gray-5: #E2E8F0;
+	--sl-color-gray-6: #EFF5F2;
+	--sl-color-gray-7: #F7FAF8;
+	--sl-color-black: #F7FAF8;
+	--sl-color-bg: #F7FAF8;
+	--sl-color-bg-nav: #FFFFFF;
+	--sl-color-bg-sidebar: #FFFFFF;
+	--sl-color-hairline-light: #E2E8F0;
+	--sl-color-hairline: #E2E8F0;
+	--sl-color-text-accent: #047857;
+}
+
+/* Harmonious dark theme if manually toggled */
 :root[data-theme='dark'] {
-    --sl-color-accent-low: #123309;
-    --sl-color-accent: #4aa827;
-    --sl-color-accent-high: #b9e6a6;
+	--sl-color-accent-low: #064E3B;
+	--sl-color-accent: #10B981;
+	--sl-color-accent-high: #A7F3D0;
+}
+
+.sl-markdown-content img {
+	border: 1px solid var(--sl-color-hairline);
+	border-radius: 12px;
+	background: #FFFFFF;
+}
+
+.sl-markdown-content a[href$='.pdf'] {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	padding: 0.5rem 0.95rem;
+	border-radius: 8px;
+	background: #059669;
+	color: #FFFFFF;
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 0.9rem;
+}
+
+.sl-markdown-content a[href$='.pdf']:hover {
+	background: #047857;
+	color: #FFFFFF;
+}
+
+.sl-markdown-content table {
+	width: 100%;
+	border-collapse: collapse;
 }

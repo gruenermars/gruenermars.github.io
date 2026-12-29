@@ -1,0 +1,15 @@
+{/* Default to light theme matching the bright homepage palette unless the user explicitly selected dark mode. */}
+<script is:inline>
+	(() => {
+		let storedTheme = '';
+		try {
+			if (typeof localStorage !== 'undefined') {
+				storedTheme = localStorage.getItem('starlight-theme') || '';
+			}
+		} catch {
+			storedTheme = '';
+		}
+		const theme = storedTheme === 'dark' ? 'dark' : 'light';
+		document.documentElement.dataset.theme = theme;
+	})();
+</script>

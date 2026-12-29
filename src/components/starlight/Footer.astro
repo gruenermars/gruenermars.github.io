@@ -1,0 +1,66 @@
+---
+import EditLink from 'virtual:starlight/components/EditLink';
+import LastUpdated from 'virtual:starlight/components/LastUpdated';
+import Pagination from 'virtual:starlight/components/Pagination';
+---
+
+<footer class="sl-flex gm-sl-footer">
+	<div class="meta sl-flex">
+		<EditLink />
+		<LastUpdated />
+	</div>
+	<Pagination />
+
+	<div class="gm-sl-legal">
+		<span class="gm-sl-copy">© 2026 Gruener Mars — Geospatial und Digital Field Services.</span>
+		<nav class="gm-sl-links" aria-label="Rechtliche Hinweise">
+			<a href="/">Startseite</a>
+			<a href="/impressum/">Impressum</a>
+			<a href="/datenschutz/">Datenschutz</a>
+			<a href="https://github.com/gruenermars" target="_blank" rel="noopener noreferrer">GitHub</a>
+		</nav>
+	</div>
+</footer>
+
+<style>
+	.gm-sl-footer {
+		flex-direction: column;
+		gap: 1.5rem;
+	}
+	.meta {
+		gap: 0.75rem 3rem;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		margin-top: 3rem;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-3);
+	}
+	.meta > :global(p:only-child) {
+		margin-inline-start: auto;
+	}
+	.gm-sl-legal {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		align-items: center;
+		gap: 0.75rem 1.5rem;
+		padding-top: 1.25rem;
+		border-top: 1px solid var(--sl-color-hairline-light);
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.gm-sl-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1.1rem;
+	}
+	.gm-sl-links a {
+		color: var(--sl-color-gray-2);
+		text-decoration: none;
+		font-weight: 600;
+	}
+	.gm-sl-links a:hover {
+		color: var(--sl-color-accent);
+		text-decoration: underline;
+	}
+</style>

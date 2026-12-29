@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { impressumTitle, impressumHtml } from '../data/legal';
+---
+
+<BaseLayout
+	title="Impressum — Gruener Mars | Geospatial und Digital Field Services"
+	description="Impressum und Pflichtangaben gemäß DDG für Gruener Mars — Geospatial und Digital Field Services."
+>
+	<header class="header">
+		<div class="container nav-inner">
+			<a href="/" class="brand" aria-label="Gruener Mars Startseite">
+				<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+					<path d="M4 13V7C4 5.34 5.34 4 7 4H13" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" />
+					<path d="M27 4H33C34.66 4 36 5.34 36 7V13" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" />
+					<path d="M36 27V33C36 34.66 34.66 36 33 36H27" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" />
+					<path d="M13 36H7C5.34 36 4 34.66 4 33V27" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" />
+					<circle cx="20" cy="20" r="8.5" fill="#059669" />
+					<circle cx="29" cy="11" r="2.4" fill="#E05A3A" />
+				</svg>
+				<div class="brand-text">
+					<span class="brand-name">Gruener Mars</span>
+					<span class="brand-sub">Geospatial und Digital Field Services</span>
+				</div>
+			</a>
+			<div class="nav-actions">
+				<a href="/" class="btn btn-secondary btn-sm">Zur Startseite</a>
+			</div>
+		</div>
+	</header>
+
+	<main class="legal-page pattern-dots">
+		<div class="container">
+			<a href="/" class="legal-back">← Zurück zur Startseite</a>
+			<article class="legal-card tech-frame">
+				<div class="section-eyebrow">RECHTLICHES // DDG</div>
+				<h1>{impressumTitle}</h1>
+				<div class="legal-prose" set:html={impressumHtml} />
+			</article>
+		</div>
+	</main>
+
+	<footer class="footer">
+		<div class="container">
+			<div class="footer-bottom" style="padding-top: 0;">
+				<span>© 2026 Gruener Mars — Geospatial und Digital Field Services.</span>
+				<div class="footer-links">
+					<a href="/">Startseite</a>
+					<a href="/methodik/">Methodik</a>
+					<a href="/datenschutz/">Datenschutz</a>
+				</div>
+			</div>
+		</div>
+	</footer>
+</BaseLayout>

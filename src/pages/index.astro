@@ -1,0 +1,1303 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {
+	impressumTitle,
+	impressumHtml,
+	datenschutzTitle,
+	datenschutzHtml,
+} from '../data/legal';
+---
+
+<BaseLayout
+	title="Gruener Mars — Geospatial und Digital Field Services | Haar bei München"
+	description="Gruener Mars — Geospatial und Digital Field Services aus Haar bei München. GIS-Kartierung, Umwelt- und Agrardatenanalyse, Felddatenerfassung sowie digitale Dokumentation für Projekte in Bayern, Deutschland, Kroatien und der EU."
+>
+	<!-- ================= HEADER ================= -->
+	<header class="header">
+		<div class="container nav-inner">
+			<a href="#top" class="brand" aria-label="Gruener Mars Startseite">
+				<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+					<path d="M4 13V7C4 5.34 5.34 4 7 4H13" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" />
+					<path d="M27 4H33C34.66 4 36 5.34 36 7V13" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" />
+					<path d="M36 27V33C36 34.66 34.66 36 33 36H27" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" />
+					<path d="M13 36H7C5.34 36 4 34.66 4 33V27" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" />
+					<circle cx="20" cy="20" r="8.5" fill="#059669" />
+					<circle cx="29" cy="11" r="2.4" fill="#E05A3A" />
+				</svg>
+				<div class="brand-text">
+					<span class="brand-name">Gruener Mars</span>
+					<span class="brand-sub">Geospatial und Digital Field Services</span>
+				</div>
+			</a>
+
+			<ul class="nav-links" id="navLinks">
+				<li><a href="#services">Leistungen</a></li>
+				<li><a href="#projects">Projekte</a></li>
+				<li><a href="#collaboration">Zusammenarbeit</a></li>
+				<li><a href="#process">Ablauf</a></li>
+				<li><a href="#about">Über uns</a></li>
+				<li><a href="#contact">Kontakt</a></li>
+			</ul>
+
+			<div class="nav-actions">
+				<a href="#contact" class="btn btn-primary">Projekt anfragen</a>
+				<button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="navLinks">
+					<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+						<line x1="3" y1="6" x2="21" y2="6" />
+						<line x1="3" y1="12" x2="21" y2="12" />
+						<line x1="3" y1="18" x2="21" y2="18" />
+					</svg>
+				</button>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<!-- ================= HERO ================= -->
+		<section id="top" class="hero pattern-dots">
+			<div class="hero-bg-ornament">
+				<div class="hero-glow-green"></div>
+				<div class="hero-glow-mars"></div>
+			</div>
+
+			<div class="container hero-grid">
+				<div class="hero-copy">
+					<div class="status-pill">
+						<span class="pulse-dot"></span>
+						<span>HAAR, MÜNCHEN UND UMGEBUNG · PROJEKTE IN BAYERN, DEUTSCHLAND</span>
+					</div>
+
+					<h1>
+						Geodaten und Feldarbeit<span class="accent-dot">.</span><br />
+						<span class="accent-word">Klar aufbereitet</span>
+					</h1>
+
+					<p class="hero-desc">
+						Wir verbinden georäumliche Daten, strukturierte Feldbeobachtungen und digitale Werkzeuge zu verständlichen Raumdatenanalysen, thematischen Karten und nachvollziehbarer Dokumentation für Landwirtschaft, Umwelt und Infrastruktur.
+					</p>
+
+					<div class="hero-cta-row">
+						<a href="#contact" class="btn btn-primary">
+							<span>Projekt anfragen</span>
+							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+								<line x1="5" y1="12" x2="19" y2="12" />
+								<polyline points="12 5 19 12 12 19" />
+							</svg>
+						</a>
+						<a href="#services" class="btn btn-secondary">Leistungen ansehen</a>
+					</div>
+
+					<div class="hero-meta-tags">
+						<span class="meta-chip">48.1086° N, 11.7306° E</span>
+						<span class="meta-chip">GIS · Open Data · Felddokumentation</span>
+						<span class="meta-chip">QGIS · GeoPackage · PDF · Webkarten</span>
+					</div>
+				</div>
+
+				<!-- Right Technical Visual Card: 3 thematic SVG tiles -->
+				<div class="hero-visual-card tech-frame">
+					<div class="schematic-header">
+						<div class="window-dots"><span></span><span></span><span></span></div>
+						<span>GEOSPATIAL_OPS // STUDIO_OVERVIEW</span>
+						<span style="color: var(--green-600); font-weight: 600;">● READY</span>
+					</div>
+
+					<div class="hero-photo-grid">
+						<!-- HINWEIS: Diese SVG-Kachel kann später durch ein Kartenbild aus public/projekte/ (z. B. haar_flaechen.jpeg) ersetzt werden. -->
+						<a href="#projects" class="hero-photo-tile featured" aria-label="Fallstudie Haar Landwirtschaftliche Flächennutzung ansehen">
+							<svg viewBox="0 0 560 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematische GIS-Karte landwirtschaftlicher Flächen in Haar">
+								<rect width="560" height="210" fill="#EFF6F2" />
+								<path d="M0 42 H560 M0 84 H560 M0 126 H560 M0 168 H560 M70 0 V210 M140 0 V210 M210 0 V210 M280 0 V210 M350 0 V210 M420 0 V210 M490 0 V210" stroke="#D5E3DC" stroke-width="0.9" />
+								<!-- Municipal boundary Haar (stylized) -->
+								<path d="M92 34 L268 20 L438 48 L488 122 L416 178 L244 184 L112 156 Z" fill="#F8FCFA" stroke="#0F172A" stroke-width="1.8" stroke-dasharray="6 4" />
+								<!-- Ackerland parcels -->
+								<path d="M126 60 L228 46 L236 108 L138 118 Z" fill="#D1FAE5" stroke="#059669" stroke-width="1.3" />
+								<path d="M244 48 L368 60 L356 126 L248 112 Z" fill="#A7F3D0" stroke="#059669" stroke-width="1.3" />
+								<path d="M148 126 L296 124 L290 164 L164 152 Z" fill="#D1FAE5" stroke="#059669" stroke-width="1.3" />
+								<path d="M368 68 L448 82 L428 144 L362 128 Z" fill="#BBF7D0" stroke="#059669" stroke-width="1.3" />
+								<!-- Baumschule -->
+								<path d="M304 128 L354 134 L344 166 L298 162 Z" fill="#FED7AA" stroke="#E05A3A" stroke-width="1.3" />
+								<!-- Grünland -->
+								<path d="M196 34 L240 28 L242 46 L198 52 Z" fill="#6EE7B7" stroke="#047857" stroke-width="1.2" />
+								<!-- Settlement core -->
+								<rect x="260" y="74" width="38" height="24" rx="3" fill="#CBD5E1" stroke="#64748B" stroke-width="1" />
+								<!-- Crosshair marker -->
+								<circle cx="279" cy="86" r="10" fill="none" stroke="#E05A3A" stroke-width="1.5" />
+								<circle cx="279" cy="86" r="2.6" fill="#E05A3A" />
+								<!-- Scale badge -->
+								<rect x="18" y="16" width="112" height="20" rx="4" fill="#FFFFFF" stroke="#CBD5E1" />
+								<text x="26" y="29" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="600">EPSG:25832 · HAAR</text>
+							</svg>
+							<div class="hero-photo-overlay">
+								<span class="hero-photo-code">CASE-01 // LANDNUTZUNG</span>
+								<span class="hero-photo-title">Haar – Landwirtschaftliche Flächennutzung (548,14 ha)</span>
+							</div>
+						</a>
+
+						<!-- HINWEIS: Diese SVG-Kachel kann später durch eine Boden- oder WSG-Kartenansicht (z. B. haar_boeden_wsg.png) ersetzt werden. -->
+						<a href="#projects" class="hero-photo-tile" aria-label="Fallstudie Böden und Wasserschutzgebiete ansehen">
+							<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematische Überlagerung von Bodentypen ÜBK 25 und Wasserschutzgebieten">
+								<rect width="280" height="160" fill="#F0F7F4" />
+								<path d="M0 40 H280 M0 80 H280 M0 120 H280 M70 0 V160 M140 0 V160 M210 0 V160" stroke="#D5E3DC" stroke-width="0.8" />
+								<!-- Soil polygons -->
+								<path d="M18 22 L154 14 L178 96 L42 128 Z" fill="#FDE68A" fill-opacity="0.55" stroke="#B45309" stroke-width="1.1" />
+								<path d="M128 38 L254 26 L262 118 L142 132 Z" fill="#FDBA74" fill-opacity="0.48" stroke="#E05A3A" stroke-width="1.1" />
+								<!-- WSG contour -->
+								<ellipse cx="192" cy="96" rx="54" ry="34" fill="#DBEAFE" fill-opacity="0.62" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="5 3" />
+								<ellipse cx="192" cy="96" rx="28" ry="17" fill="#93C5FD" fill-opacity="0.45" stroke="#1D4ED8" stroke-width="1.2" />
+								<text x="16" y="24" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="8" font-weight="600">ÜBK 25 + WSG</text>
+							</svg>
+							<div class="hero-photo-overlay">
+								<span class="hero-photo-code">CASE-02 // BODEN</span>
+								<span class="hero-photo-title">Böden und Wasserschutz</span>
+							</div>
+						</a>
+
+						<!-- HINWEIS: Diese SVG-Kachel kann später durch ein reales Felddokumentations- oder Sensorfoto ersetzt werden. -->
+						<a href="#services" class="hero-photo-tile" aria-label="Felddokumentation und IoT-Sensordaten ansehen">
+							<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schematische Darstellung georeferenzierter Feldpunkte und IoT-Sensoren">
+								<rect width="280" height="160" fill="#F3F8F6" />
+								<path d="M0 40 H280 M0 80 H280 M0 120 H280 M70 0 V160 M140 0 V160 M210 0 V160" stroke="#D5E3DC" stroke-width="0.8" />
+								<!-- Route line -->
+								<path d="M40 108 Q96 42 146 74 T236 46" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="4 4" />
+								<!-- Field pins -->
+								<circle cx="40" cy="108" r="11" fill="#059669" fill-opacity="0.16" />
+								<circle cx="40" cy="108" r="5" fill="#059669" stroke="#FFFFFF" stroke-width="1.5" />
+								<circle cx="146" cy="74" r="13" fill="#E05A3A" fill-opacity="0.18" />
+								<circle cx="146" cy="74" r="5.5" fill="#E05A3A" stroke="#FFFFFF" stroke-width="1.5" />
+								<circle cx="236" cy="46" r="11" fill="#059669" fill-opacity="0.16" />
+								<circle cx="236" cy="46" r="5" fill="#059669" stroke="#FFFFFF" stroke-width="1.5" />
+								<!-- Signal arcs -->
+								<path d="M160 66 A16 16 0 0 1 162 84" fill="none" stroke="#E05A3A" stroke-width="1.3" stroke-linecap="round" />
+								<path d="M166 61 A24 24 0 0 1 169 89" fill="none" stroke="#E05A3A" stroke-width="1.1" stroke-linecap="round" opacity="0.65" />
+								<!-- Mini chart bar -->
+								<rect x="18" y="16" width="102" height="20" rx="4" fill="#FFFFFF" stroke="#CBD5E1" />
+								<text x="26" y="29" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="8" font-weight="600">GPS · FOTO · IOT</text>
+							</svg>
+							<div class="hero-photo-overlay">
+								<span class="hero-photo-code">SVC-03 // FIELD</span>
+								<span class="hero-photo-title">Felddoku und IoT-Punkte</span>
+							</div>
+						</a>
+					</div>
+
+					<div class="schematic-footer-grid">
+						<div class="mini-telemetry">
+							<div class="mini-telemetry-label">Fokus</div>
+							<div class="mini-telemetry-val"><span class="led-green"></span> Haar / München / EU</div>
+						</div>
+						<div class="mini-telemetry">
+							<div class="mini-telemetry-label">Formate</div>
+							<div class="mini-telemetry-val"><span class="led-mars"></span> PDF · GPKG · CSV · Web</div>
+						</div>
+						<div class="mini-telemetry">
+							<div class="mini-telemetry-label">Modell</div>
+							<div class="mini-telemetry-val"><span class="led-green"></span> Forschung · B2B</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ================= TECHNICAL SPEC STRIP ================= -->
+		<div class="spec-strip">
+			<div class="container spec-grid">
+				<div class="spec-item">
+					<div class="spec-code"><span>01 // DATENBASIS</span><span class="crosshair">+</span></div>
+					<div class="spec-title">Transparente Quellen</div>
+					<div class="spec-text">Arbeit mit offenen (OpenData Bayern, DWD, OSM), lizenzierten und Kundendaten inklusive Quellen- und Datumsangabe.</div>
+				</div>
+				<div class="spec-item">
+					<div class="spec-code"><span>02 // METHODIK</span><span class="crosshair">+</span></div>
+					<div class="spec-title">Keine Scheingenauigkeit</div>
+					<div class="spec-text">Klare Trennung zwischen gemessenen, abgeleiteten und geschätzten Daten samt dokumentierten Grenzen.</div>
+				</div>
+				<div class="spec-item">
+					<div class="spec-code"><span>03 // FELDARBEIT</span><span class="crosshair">+</span></div>
+					<div class="spec-title">Praxisnah vor Ort</div>
+					<div class="spec-text">Georeferenzierte Datenerfassung und Fotodokumentation ausschließlich mit Einverständnis der Eigentümer.</div>
+				</div>
+				<div class="spec-item">
+					<div class="spec-code"><span>04 // FLEXIBILITÄT</span><span class="crosshair">+</span></div>
+					<div class="spec-title">Modular buchbar</div>
+					<div class="spec-text">Unterstützung für Forschungskonsortien, Pilotprojekte und klar abgegrenzte kommerzielle Aufgaben.</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- ================= SERVICES SECTION (3x2) ================= -->
+		<section id="services" class="section">
+			<div class="container">
+				<div class="section-header reveal">
+					<div class="section-eyebrow">SYS.SERVICES // 06</div>
+					<h2 class="section-title">Sechs modulare Leistungsbereiche für Raumdaten und Feldarbeit</h2>
+					<p class="section-subtitle">
+						Praktische, datenbasierte Unterstützung statt überdimensionierter Plattformprojekte. Jede Leistung wird schrittweise nach konkretem Bedarf, verfügbaren Daten und vereinbarter Methodik umgesetzt.
+					</p>
+				</div>
+
+				<div class="services-grid">
+					<!-- SVC-01 -->
+					<article class="service-card reveal">
+						<div class="service-card-top">
+							<div class="service-icon-box">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6" />
+									<line x1="8" y1="2" x2="8" y2="18" />
+									<line x1="16" y1="6" x2="16" y2="22" />
+								</svg>
+							</div>
+							<span class="service-id">SVC-01 // GIS</span>
+						</div>
+						<h3>GIS-Kartierung und Raumanalyse</h3>
+						<p class="service-lead">Thematische Karten und räumliche Auswertungen auf Basis öffentlicher, lizenzierter oder bereitgestellter Daten.</p>
+						<ul class="service-list">
+							<li>Analyse von Landnutzung und landwirtschaftlichen Flächen</li>
+							<li>Räumlicher Überblick über Bodentypen, Relief und Umweltzonen</li>
+							<li>Verschneidung von Agrarflächen mit Wasserschutzgebieten</li>
+							<li>Kartierung von Vegetation, Grünflächen und Bodenbedeckung</li>
+							<li>Erreichbarkeits-, Distanz- und Nachbarschaftsanalysen</li>
+						</ul>
+						<div class="service-clients">
+							<strong>Lieferumfang:</strong>
+							<span class="client-pill">PDF-Karten</span>
+							<span class="client-pill">GIS-Projekt</span>
+							<span class="client-pill">Datensatz</span>
+							<span class="client-pill">Methodik</span>
+						</div>
+					</article>
+
+					<!-- SVC-02 -->
+					<article class="service-card reveal">
+						<div class="service-card-top">
+							<div class="service-icon-box mars-tint">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+									<path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+								</svg>
+							</div>
+							<span class="service-id">SVC-02 // UMWELT UND AGRAR</span>
+						</div>
+						<h3>Umwelt- und Agrardatenanalyse</h3>
+						<p class="service-lead">Verknüpfung räumlicher, ökologischer, klimatischer und agrarischer Informationen für eine klare Ausgangslage.</p>
+						<ul class="service-list">
+							<li>Überblick über landwirtschaftliche Flächen und Umweltkontext</li>
+							<li>Zusammenstellung verfügbarer Daten zu Boden, Wasser und Niederschlag</li>
+							<li>Auswertung von Veränderungen der Landbedeckung im Zeitverlauf</li>
+							<li>Explorative Analyse von Vegetation und saisonalen Mustern</li>
+							<li>Datenvorbereitung für Fachberatung und Umweltplanungsbüros</li>
+						</ul>
+						<div class="service-clients">
+							<strong>Lieferumfang:</strong>
+							<span class="client-pill">Karten</span>
+							<span class="client-pill">Tabellen</span>
+							<span class="client-pill">Diagramme</span>
+							<span class="client-pill">Grenzwerte</span>
+						</div>
+					</article>
+
+					<!-- SVC-03 -->
+					<article class="service-card reveal">
+						<div class="service-card-top">
+							<div class="service-icon-box">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+									<circle cx="12" cy="10" r="3" />
+								</svg>
+							</div>
+							<span class="service-id">SVC-03 // FELDARBEIT</span>
+						</div>
+						<h3>Felddatenerfassung und digitale Dokumentation</h3>
+						<p class="service-lead">Georeferenzierte Dokumentation vor Ort nach vorab abgestimmtem Protokoll und mit Zugangsfreigabe.</p>
+						<ul class="service-list">
+							<li>Georeferenzierte Fotografie von Standorten und Teilflächen</li>
+							<li>Erfassung sichtbarer Merkmale von Flächen, Wegen und Infrastruktur</li>
+							<li>Feldüberprüfung ausgewählter GIS-Layer und Objekte</li>
+							<li>Strukturierte Datenerfassung mit mobilen GIS-Formularen</li>
+							<li>Durchführung ausschließlich mit Erlaubnis von Eigentümer oder Bewirtschafter</li>
+						</ul>
+						<div class="service-clients">
+							<strong>Lieferumfang:</strong>
+							<span class="client-pill">Foto-Doku</span>
+							<span class="client-pill">Koordinaten</span>
+							<span class="client-pill">GIS-Layer</span>
+							<span class="client-pill">Feldbericht</span>
+						</div>
+					</article>
+
+					<!-- SVC-04 -->
+					<article class="service-card reveal">
+						<div class="service-card-top">
+							<div class="service-icon-box mars-tint">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<polygon points="12 2 2 7 12 12 22 7 12 2" />
+									<polyline points="2 17 12 22 22 17" />
+									<polyline points="2 12 12 17 22 12" />
+								</svg>
+							</div>
+							<span class="service-id">SVC-04 // DATENINTEGRATION</span>
+						</div>
+						<h3>Geodatenintegration und Digital Mapping</h3>
+						<p class="service-lead">Zusammenführung unterschiedlicher Quellen in bereinigte Geodatensätze und leicht bedienbare Karten.</p>
+						<ul class="service-list">
+							<li>Kombination öffentlicher Geodaten mit Kundendatensätzen</li>
+							<li>Vereinheitlichung von Koordinatensystemen und Attributstrukturen</li>
+							<li>Aufbau sauberer räumlicher Datenbanken und GeoPackages</li>
+							<li>Verknüpfung von Standorten mit Zeitreihen oder Betriebsdaten</li>
+							<li>Erstellung einfacher interaktiver Webkarten und Dashboards</li>
+						</ul>
+						<div class="service-clients">
+							<strong>Lieferumfang:</strong>
+							<span class="client-pill">Bereinigte Daten</span>
+							<span class="client-pill">Webkarte</span>
+							<span class="client-pill">Dashboard</span>
+						</div>
+					</article>
+
+					<!-- SVC-05 -->
+					<article class="service-card reveal">
+						<div class="service-card-top">
+							<div class="service-icon-box">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<path d="M5 12.55a11 11 0 0 1 14.08 0" />
+									<path d="M1.42 9a16 16 0 0 1 21.16 0" />
+									<path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+									<line x1="12" y1="20" x2="12.01" y2="20" />
+								</svg>
+							</div>
+							<span class="service-id">SVC-05 // IOT UND SENSORIK</span>
+						</div>
+						<h3>IoT- und Sensordatenvisualisierung</h3>
+						<p class="service-lead">Experimentelle und projektbezogene Einbindung öffentlicher IoT-Netze oder eigener Projektsensoren.</p>
+						<ul class="service-list">
+							<li>Räumliche Darstellung von Messstandorten und Datenlücken</li>
+							<li>Visualisierung von Temperatur, Feuchte und Luftqualität</li>
+							<li>Integration von TTN, Sensor.Community, openSenseMap oder Kundensensoren</li>
+							<li>Verknüpfung von Zeitreihen mit Umwelt- und Kartendaten</li>
+						</ul>
+						<div class="service-note">
+							Hinweis: Wird als Pilot oder Proof of Concept angeboten, nicht als zertifiziertes Messsystem oder amtliches Monitoring.
+						</div>
+						<div class="service-clients">
+							<strong>Lieferumfang:</strong>
+							<span class="client-pill">Sensorkarte</span>
+							<span class="client-pill">Zeitreihen</span>
+							<span class="client-pill">PoC-Dashboard</span>
+						</div>
+					</article>
+
+					<!-- SVC-06 -->
+					<article class="service-card reveal">
+						<div class="service-card-top">
+							<div class="service-icon-box mars-tint">
+								<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<rect x="3" y="4" width="18" height="14" rx="2" />
+									<line x1="8" y1="20" x2="16" y2="20" />
+									<line x1="12" y1="18" x2="12" y2="20" />
+									<polyline points="8 11 10.5 13.5 16 8" />
+								</svg>
+							</div>
+							<span class="service-id">SVC-06 // PROJEKTSUPPORT</span>
+						</div>
+						<h3>Technische und digitale Projektunterstützung</h3>
+						<p class="service-lead">Praktische Schnittstelle zwischen IT, Raumdaten und Feldarbeit für Partnerprojekte und Piloten.</p>
+						<ul class="service-list">
+							<li>Technische Vorbereitung kleiner Demo- und Testumgebungen</li>
+							<li>Strukturierung, Versionierung und Dokumentation von Projektdaten</li>
+							<li>Unterstützung beim Testen digitaler Karten- und Datenerfassungstools</li>
+							<li>Erstellung verständlicher technischer Berichte und Übersichten</li>
+							<li>Anbindung einfacher GIS-Ansichten an bestehende Projektsysteme</li>
+						</ul>
+						<div class="service-clients">
+							<strong>Lieferumfang:</strong>
+							<span class="client-pill">Dokumentation</span>
+							<span class="client-pill">Testdaten</span>
+							<span class="client-pill">Projektsupport</span>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- ================= PROJECTS / CASE STUDIES ================= -->
+		<section id="projects" class="section section-alt">
+			<div class="container">
+				<div class="section-header reveal">
+					<div class="section-eyebrow">PORTFOLIO // CASE STUDIES</div>
+					<h2 class="section-title">Angewandte Fallstudien und Ergebnisbeispiele</h2>
+					<p class="section-subtitle">
+						Eigene Fallstudien aus Haar bei München zeigen unsere Arbeitsweise: klare Fragestellung, transparente offene Datenquellen, saubere GIS-Verarbeitung in EPSG:25832 und offen benannte Grenzen.
+					</p>
+				</div>
+
+				<div class="deliverables-wrap tech-frame reveal">
+					<div class="tabs-bar" role="tablist" aria-label="Fallstudien und Methodik">
+						<button type="button" class="tab-btn active" role="tab" aria-selected="true" aria-controls="tab-landuse" data-tab="tab-landuse">01 // HAAR_LANDNUTZUNG.GPKG</button>
+						<button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-soil-wsg" data-tab="tab-soil-wsg">02 // HAAR_BODEN_WASSER.PDF</button>
+						<button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-method" data-tab="tab-method">03 // METHODIK_UND_DATENQUELLEN.TXT</button>
+					</div>
+
+					<!-- Tab 1: Haar Landwirtschaft -->
+					<div class="tab-panel active" id="tab-landuse" role="tabpanel">
+						<div class="case-grid">
+							<div class="case-media">
+								<img
+									src="/projekte/haar-landwirtschaft/haar_flaechen.jpeg"
+									alt="Karte Stadt Haar Landwirtschaftliche Flächennutzung auf Basis von ALKIS und DOP 20"
+									loading="lazy"
+								/>
+								<div class="case-media-caption">
+									<span>COORD: EPSG:25832 · QUELLE: ALKIS, DOP 20</span>
+									<span>STADT HAAR (LANDKREIS MÜNCHEN)</span>
+								</div>
+							</div>
+
+							<div class="case-details">
+								<div class="case-meta-card">
+									<h3>Haar – Landwirtschaftliche Flächennutzung</h3>
+									<p><strong>Fragestellung:</strong> Wie verteilen sich die landwirtschaftlich genutzten Flächen im Gemeindegebiet der Stadt Haar nach Nutzungsart und Gesamtfläche?</p>
+									<p><strong>Datenquellen:</strong> ALKIS (Verwaltungsgebiete und Tatsächliche Nutzung) sowie DOP 20 der Bayerischen Vermessungsverwaltung (CC BY 4.0).</p>
+								</div>
+
+								<div class="mock-table-wrap">
+									<table class="mock-table">
+										<thead>
+											<tr>
+												<th>Nutzungsart</th>
+												<th class="num">Fläche (ha)</th>
+												<th class="num">Anteil (%)</th>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td>Ackerland</td>
+												<td class="num">513,45 ha</td>
+												<td class="num">93,67 %</td>
+											</tr>
+											<tr>
+												<td>Baumschule</td>
+												<td class="num">17,61 ha</td>
+												<td class="num">3,21 %</td>
+											</tr>
+											<tr>
+												<td>Grünland</td>
+												<td class="num">17,08 ha</td>
+												<td class="num">3,12 %</td>
+											</tr>
+											<tr class="total-row">
+												<td>Gesamtfläche</td>
+												<td class="num">548,14 ha</td>
+												<td class="num">100,00 %</td>
+											</tr>
+										</tbody>
+									</table>
+								</div>
+
+								<div class="case-meta-card">
+									<p><strong>Methodik und möglicher Ausbau:</strong> Zuschnitt auf die Gemeindegrenze, Filterung auf landwirtschaftliche Nutzung und Flächenberechnung in QGIS. Mögliche nächste Schritte sind Analysen von Nutzungsänderungen, Zufahrten, Vegetationsrändern sowie dem Übergang zum Siedlungsraum.</p>
+								</div>
+
+								<div class="case-actions">
+									<a href="/projekte/haar-landwirtschaft/haar_flaechen.pdf" class="btn btn-primary btn-sm" download>PDF-Karte herunterladen</a>
+									<a href="/projekte/haar-landwirtschaft/" class="btn btn-secondary btn-sm">Vollständige Fallstudie öffnen</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- Tab 2: Haar Böden und Wasserschutzgebiete -->
+					<div class="tab-panel" id="tab-soil-wsg" role="tabpanel">
+						<div class="case-grid">
+							<div class="case-media">
+								<img
+									src="/projekte/haar-boeden-wsg/haar_boeden_wsg.png"
+									alt="Karte Stadt Haar Böden nach ÜBK 25 und Trinkwasserschutzgebiete im Zusammenspiel mit Agrarflächen"
+									loading="lazy"
+								/>
+								<div class="case-media-caption">
+									<span>LAYER: ÜBK 25 · WSG · ALKIS</span>
+									<span>BAYERISCHES LANDESAMT FÜR UMWELT (LFU)</span>
+								</div>
+							</div>
+
+							<div class="case-details">
+								<div class="case-meta-card">
+									<h3>Haar – Böden und Wasserschutzgebiete</h3>
+									<p><strong>Fragestellung:</strong> Wie verhalten sich landwirtschaftliche Nutzflächen im Stadtgebiet Haar räumlich zu den Bodeneinheiten der ÜBK 25 sowie zu festgesetzten und geplanten Trinkwasserschutzgebieten?</p>
+									<p><strong>Wesentliche Beobachtung:</strong> Die Kartiereinheit <strong>22b</strong> (Braunerde und Parabraunerde über Schotter) dominiert das Gemeindegebiet, ergänzt durch <strong>18a</strong> (Pararendzina) im Zentrum und Süden sowie <strong>22a</strong> im Norden. Im Südosten (Richtung Grasbrunn) reicht ein festgesetztes Trinkwasserschutzgebiet in das Stadtgebiet hinein.</p>
+								</div>
+
+								<div class="mock-table-wrap">
+									<table class="mock-table">
+										<thead>
+											<tr>
+												<th>Einheit</th>
+												<th>Lage</th>
+												<th>Bodenkundliche Kurzinfo</th>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td class="mono">22b</td>
+												<td>Dominant</td>
+												<td>Braunerde und Parabraunerde aus kiesführendem Lehm über Schotter</td>
+											</tr>
+											<tr>
+												<td class="mono">18a</td>
+												<td>Zentral / Süd</td>
+												<td>(Acker-)Pararendzina aus Carbonatsandkies über Schotter</td>
+											</tr>
+											<tr>
+												<td class="mono">22a</td>
+												<td>Norden</td>
+												<td>Kleinere Bodeneinheit im nördlichen Gemeindegebiet</td>
+											</tr>
+										</tbody>
+									</table>
+								</div>
+
+								<div class="disclaimer-box">
+									<strong>Methodische Einschränkung:</strong> Die Überlagerung dient als informatives räumliches Screening. Sie ersetzt weder eine behördliche Prüfung geltender Rechtsvorschriften noch eine verbindliche Abgrenzung oder ein agronomisches Fachgutachten.
+								</div>
+
+								<div class="case-actions">
+									<a href="/projekte/haar-boeden-wsg/haar_boeden_wsg.pdf" class="btn btn-primary btn-sm" download>PDF-Karte herunterladen</a>
+									<a href="/projekte/haar-boeden-wsg/" class="btn btn-secondary btn-sm">Vollständige Fallstudie öffnen</a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- Tab 3: Methodik und Datenquellen -->
+					<div class="tab-panel" id="tab-method" role="tabpanel">
+						<div class="sources-grid">
+							<div class="case-meta-card">
+								<h3>Verwendete offene Datenquellen</h3>
+								<div class="checklist-log" style="margin-top: 12px;">
+									<div class="log-row">
+										<span><strong>GeodatenOnline / OpenData Bayern:</strong> DOP, DGM, LoD2, ALKIS</span>
+										<span class="tag-ok">OPEN DATA</span>
+									</div>
+									<div class="log-row">
+										<span><strong>UmweltAtlas Bayern (LfU):</strong> Bodenkarten (ÜBK 25), Wasser, Schutzgebiete</span>
+										<span class="tag-ok">AMTLICH</span>
+									</div>
+									<div class="log-row">
+										<span><strong>DWD Open Data:</strong> Meteorologische Zeitreihen, Niederschlag, Temperatur</span>
+										<span class="tag-ok">KLIMA</span>
+									</div>
+									<div class="log-row">
+										<span><strong>OpenStreetMap:</strong> Wege, Straßen, Infrastruktur und Orientierung</span>
+										<span class="tag-ok">COMMUNITY</span>
+									</div>
+									<div class="log-row">
+										<span><strong>Copernicus / Sentinel-2:</strong> Multispektrale Erdbeobachtungsdaten</span>
+										<span class="tag-ok">SAT</span>
+									</div>
+									<div class="log-row">
+										<span><strong>TTN / Sensor.Community:</strong> Lokale IoT- und Umweltsensordaten</span>
+										<span class="tag-warn">PILOT</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="case-meta-card">
+								<h3>Qualitätsprinzipien und bekannte Grenzen</h3>
+								<div class="checklist-log" style="margin-top: 12px;">
+									<div class="log-row">
+										<span><strong>DOP 20 (RGB) vs. NDVI:</strong> Ein reines RGB-Orthofoto ersetzt keine multispektralen Daten. Für NDVI werden NIR- und Red-Edge-Kanäle (z. B. Sentinel-2) benötigt.</span>
+										<span class="tag-warn">GRENZE</span>
+									</div>
+									<div class="log-row">
+										<span><strong>DGM-Abflussmodell:</strong> Eine topografische Reliefanalyse ist keine amtliche Starkregen- oder Hochwassergefahrenkarte.</span>
+										<span class="tag-warn">GRENZE</span>
+									</div>
+									<div class="log-row">
+										<span><strong>LoD2-Solarpotenzial:</strong> Abschätzungen aus 3D-Gebäudemodellen hängen stark von Vegetation, Verschattung und Dachneigung ab.</span>
+										<span class="tag-warn">GRENZE</span>
+									</div>
+									<div class="log-row">
+										<span><strong>WSG-Screening:</strong> Räumliche Überschneidungen ersetzen keine rechtliche oder agronomische Einzelfallprüfung.</span>
+										<span class="tag-warn">GRENZE</span>
+									</div>
+								</div>
+								<div class="case-actions" style="margin-top: 16px;">
+									<a href="/methodik/" class="btn btn-secondary btn-sm">Ausführliche Methodik lesen</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ================= COLLABORATION, COVERAGE AND BOUNDARIES ================= -->
+		<section id="collaboration" class="section">
+			<div class="container coverage-grid">
+				<div class="reveal">
+					<div class="section-eyebrow">REGION // ZUSAMMENARBEIT</div>
+					<h2 class="section-title">Zwei klare Kooperationsmodelle mit regionalem Anker in Haar</h2>
+					<p class="section-subtitle">
+						Ob als verlässlicher Projektpartner für Forschung und Initiativen oder für abgegrenzte kommerzielle Aufgaben: Wir unterstützen gezielt dort, wo Raumdaten, Struktur und Praxisnähe gefragt sind.
+					</p>
+
+					<div class="collab-models-grid">
+						<div class="collab-card">
+							<span class="mono">MODEL A // FORSCHUNG</span>
+							<h3>Projekt- und Forschungskooperationen</h3>
+							<p>Für Hochschulen, Institute, EIP-Operationelle Gruppen, Konsortien, Kommunen und Verbände: Übernahme einzelner Arbeitspakete, Datenaufbereitung, Feldvalidierung sowie Karten für Berichte.</p>
+						</div>
+						<div class="collab-card">
+							<span class="mono">MODEL B // KOMMERZIELL</span>
+							<h3>Kommerzielle Dienstleistungen</h3>
+							<p>Für Betriebe, Beratung, Ingenieur- und Umweltbüros sowie IT-, GIS- und IoT-Unternehmen: vereinbarte Analysen, thematische Karten, Felddokumentation, Pilotprojekte und Subcontracting.</p>
+						</div>
+					</div>
+
+					<div class="mono" style="font-size: 0.74rem; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.06em;">
+						Zielgruppen und Partner
+					</div>
+					<div class="target-groups">
+						<span class="target-chip"><span class="led-green"></span> Landwirtschaft und Agritech</span>
+						<span class="target-chip"><span class="led-green"></span> Forschung und Hochschulen</span>
+						<span class="target-chip"><span class="led-green"></span> Umwelt und Wasserwirtschaft</span>
+						<span class="target-chip"><span class="led-mars"></span> Infrastruktur und Energie</span>
+						<span class="target-chip"><span class="led-green"></span> IT- und GIS-Unternehmen</span>
+						<span class="target-chip"><span class="led-green"></span> Kommunen und Verbände</span>
+					</div>
+				</div>
+
+				<div>
+					<!-- Custom Stylized Map SVG centered on Haar / München -->
+					<div class="map-card tech-frame reveal">
+						<div class="pattern-hatch" style="height: 8px; border-radius: 99px; margin-bottom: 16px;"></div>
+						<svg viewBox="0 0 460 350" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stilisierte Übersichtskarte mit Standort Haar bei München und umliegenden Orten">
+							<rect width="460" height="350" rx="14" fill="#F8FCFA" stroke="#E2E8F0" />
+							<!-- Blueprint grid -->
+							<path d="M0 70 H460 M0 140 H460 M0 210 H460 M0 280 H460 M92 0 V350 M184 0 V350 M276 0 V350 M368 0 V350" stroke="#E2E8F0" stroke-width="0.75" />
+
+							<!-- Service zone centered on Haar -->
+							<circle cx="268" cy="182" r="140" fill="rgba(16,185,129,0.06)" stroke="#059669" stroke-width="1.5" stroke-dasharray="6 5" />
+							<circle cx="268" cy="182" r="82" fill="rgba(16,185,129,0.06)" stroke="#A7F3D0" stroke-width="1.2" />
+
+							<!-- Stylized Isar river curve -->
+							<path d="M168 334 C178 278, 198 225, 206 176 C216 126, 240 82, 276 28" stroke="#93C5FD" stroke-width="3" stroke-linecap="round" opacity="0.58" />
+
+							<!-- Connections -->
+							<path d="M206 176 L268 182 L364 198" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="3 3" />
+							<path d="M268 182 L338 118" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="3 3" />
+							<path d="M206 176 L146 116" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="3 3" />
+
+							<!-- Surrounding Hubs -->
+							<g font-family="JetBrains Mono, monospace" font-size="9.5" fill="#475569">
+								<circle cx="242" cy="64" r="4.5" fill="#FFFFFF" stroke="#059669" stroke-width="2" />
+								<text x="252" y="67">Freising</text>
+
+								<circle cx="218" cy="118" r="4.5" fill="#FFFFFF" stroke="#059669" stroke-width="2" />
+								<text x="228" y="121">Garching</text>
+
+								<circle cx="146" cy="116" r="4.5" fill="#FFFFFF" stroke="#059669" stroke-width="2" />
+								<text x="90" y="119">Dachau</text>
+
+								<circle cx="142" cy="248" r="4.5" fill="#FFFFFF" stroke="#059669" stroke-width="2" />
+								<text x="68" y="252">Starnberg</text>
+
+								<circle cx="338" cy="118" r="4.5" fill="#FFFFFF" stroke="#059669" stroke-width="2" />
+								<text x="348" y="121">Erding</text>
+
+								<circle cx="364" cy="198" r="4.5" fill="#FFFFFF" stroke="#059669" stroke-width="2" />
+								<text x="374" y="201">Ebersberg</text>
+
+								<circle cx="206" cy="176" r="5.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2" />
+								<text x="134" y="180" fill="#0F172A" font-weight="600">München</text>
+							</g>
+
+							<!-- Center Pin: Haar -->
+							<circle cx="268" cy="182" r="18" fill="rgba(224,90,58,0.16)" />
+							<circle cx="268" cy="182" r="8" fill="#E05A3A" stroke="#FFFFFF" stroke-width="2" />
+							<rect x="242" y="204" width="54" height="22" rx="6" fill="#0F172A" />
+							<text x="253" y="219" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">HAAR</text>
+
+							<!-- Radius badge -->
+							<rect x="16" y="16" width="154" height="24" rx="6" fill="#FFFFFF" stroke="#E2E8F0" />
+							<text x="26" y="32" fill="#047857" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">STANDORT: HAAR / MUC</text>
+						</svg>
+
+						<div class="map-caption">
+							<span>48.1086° N, 11.7306° E</span>
+							<span>Standort Haar bei München · Projekte in Bayern, Deutschland, Kroatien und der EU</span>
+						</div>
+					</div>
+
+					<div class="advantage-callout reveal">
+						<h4>Klare Grenzen unserer Leistungen</h4>
+						<ul>
+							<li>Kein amtliches Vermessungsbüro und keine katasterrechtlichen Vermessungen.</li>
+							<li>Keine offiziellen Zertifikate, rechtlichen Bewertungen oder behördlichen Gutachten.</li>
+							<li>Kein Ersatz für zugelassene Agronomen, Bauingenieure oder Hydrogeologen.</li>
+							<li>Keine Entwicklung komplexer Enterprise-Plattformen in der Startphase.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ================= WORKFLOW (3x2) AND BILLING MODELS ================= -->
+		<section id="process" class="section section-alt">
+			<div class="container">
+				<div class="section-header reveal">
+					<div class="section-eyebrow">WORKFLOW // PROJEKTABLAUF</div>
+					<h2 class="section-title">Strukturierter Ablauf von der Anfrage bis zur Übergabe</h2>
+					<p class="section-subtitle">
+						Jedes Vorhaben startet erst nach geklärter Aufgabenstellung und Freigabe. So bleiben Aufwand, Datenbasis und Ergebnisse jederzeit nachvollziehbar.
+					</p>
+				</div>
+
+				<div class="process-grid">
+					<div class="process-step reveal">
+						<span class="step-num">STEP 01</span>
+						<h4>Anfrage und Freigabe</h4>
+						<p>Klärung von Zweck, Ansprechpartner, Zugriffsrechten auf Daten und Standort sowie schriftliche Freigabe des Arbeitsumfangs.</p>
+					</div>
+					<div class="process-step reveal">
+						<span class="step-num">STEP 02</span>
+						<h4>Umfang und Methodik</h4>
+						<p>Definition der Fragestellung, Auswahl geeigneter Datenquellen, Benennung der Grenzen sowie Angebot mit klarem Lieferumfang.</p>
+					</div>
+					<div class="process-step reveal">
+						<span class="step-num">STEP 03</span>
+						<h4>Daten- und Feldarbeit</h4>
+						<p>Datenabruf, GIS-Aufbereitung und räumliche Analyse sowie vereinbarte georeferenzierte Datenerfassung vor Ort.</p>
+					</div>
+					<div class="process-step reveal">
+						<span class="step-num">STEP 04</span>
+						<h4>Qualitätssicherung</h4>
+						<p>Prüfung von Geometrie, Koordinatensystem und Lizenzen sowie saubere Trennung beobachteter von abgeleiteten Werten.</p>
+					</div>
+					<div class="process-step reveal">
+						<span class="step-num">STEP 05</span>
+						<h4>Übergabe und Dokumentation</h4>
+						<p>Auslieferung von PDF-Karten, Datensätzen, Methodikbeschreibung sowie einer Liste aller Quellen und Stichtage.</p>
+					</div>
+					<div class="process-step reveal">
+						<span class="step-num">STEP 06</span>
+						<h4>Veröffentlichung und Folgeprojekt</h4>
+						<p>Aufnahme in das Portfolio ausschließlich nach schriftlicher Zustimmung. Bei Bedarf folgen regelmäßige Aktualisierungen.</p>
+					</div>
+				</div>
+
+				<div class="models-banner reveal">
+					<div class="models-header">
+						<div>
+							<div class="mono" style="font-size: 0.74rem; color: var(--green-700); font-weight: 600;">ABRECHNUNGSMODELLE</div>
+							<h3 style="font-size: 1.25rem; margin-top: 2px;">Transparente Vergütungsformen nach Projektumfang</h3>
+						</div>
+						<span class="meta-chip">Nebengewerbe · Angebot nach Aufwand</span>
+					</div>
+					<div class="models-grid">
+						<div class="model-box">
+							<strong>Festpreisprojekt</strong>
+							<span>Für klar abgegrenzte Aufgabenstellungen, Datenquellen und vereinbarte Lieferergebnisse.</span>
+						</div>
+						<div class="model-box">
+							<strong>Tagessatz oder Stundensatz</strong>
+							<span>Geeignet für Feldarbeit, Vor-Ort-Aufnahmen und flexible Projektunterstützung.</span>
+						</div>
+						<div class="model-box">
+							<strong>Projektpaket</strong>
+							<span>Kombinierte Umsetzung aus Datenanalyse, Felddokumentation und Abschlussbericht.</span>
+						</div>
+						<div class="model-box">
+							<strong>Subcontracting und Aktualisierung</strong>
+							<span>Definierte Arbeitspakete in größeren Projekten sowie wiederkehrende Daten-Updates.</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ================= ABOUT / COMPETENCE PROFILE ================= -->
+		<section id="about" class="section">
+			<div class="container about-grid">
+				<div class="reveal">
+					<div class="section-eyebrow">PROFIL // ÜBER UNS</div>
+					<h2 class="section-title">Verbindung aus Agrarwissen, IT-Praxis und GIS-Aufbau</h2>
+					<p class="section-subtitle">
+						Gruener Mars entsteht als kleines, unabhängiges Studio im Nebengewerbe mit Sitz in Haar bei München. Wir verfolgen keinen überzogenen Anspruch als Großagentur, sondern setzen auf gründliche Arbeit, ehrliche Kommunikation und nachvollziehbare Ergebnisse.
+					</p>
+
+					<div class="principle-card">
+						<span class="mono">GRUNDPRINZIP</span>
+						<p>Zuerst das Problem verstehen, dann passende Daten finden, eine verlässliche Methode wählen, bei Bedarf vor Ort prüfen und ein sauber dokumentiertes Ergebnis übergeben.</p>
+					</div>
+				</div>
+
+				<div class="about-pillars reveal">
+					<div class="about-pillar">
+						<span class="mono">01 // FACHLICHER HINTERGRUND</span>
+						<h4>Agronomisches Verständnis</h4>
+						<p>Verständnis für landwirtschaftliche Flächennutzung, Bodenkontext und praxisnahe Fragestellungen im ländlichen Raum.</p>
+					</div>
+					<div class="about-pillar">
+						<span class="mono">02 // TECHNIK</span>
+						<h4>Praktische IT-Erfahrung</h4>
+						<p>Strukturierter Umgang mit Datenformaten, Systemen, Dokumentation und reproduzierbaren digitalen Arbeitsabläufen.</p>
+					</div>
+					<div class="about-pillar">
+						<span class="mono">03 // WEITERENTWICKLUNG</span>
+						<h4>Aufbau von GIS- und Geodatenkompetenzen</h4>
+						<p>Kontinuierlicher Ausbau von QGIS-, Webmapping- und IoT-Kenntnissen anhand realer, öffentlich dokumentierter Fallstudien.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ================= CONTACT SECTION ================= -->
+		<section id="contact" class="section pattern-dots">
+			<div class="container">
+				<div class="contact-card tech-frame reveal">
+					<div>
+						<div class="section-eyebrow">CONTACT // PROJEKTANFRAGE</div>
+						<h2 class="section-title" style="font-size: 2rem;">Haben Sie ein Projekt oder eine Fragestellung rund um Geodaten?</h2>
+						<p class="section-subtitle">
+							Schildern Sie kurz Ort, Zielsetzung und gewünschtes Ergebnis. Wir melden uns zeitnah mit einer realistischen Einschätzung zu Machbarkeit und Umfang.
+						</p>
+
+						<div class="contact-info-list">
+							<div class="contact-info-item">
+								<div class="contact-icon">
+									<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+										<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+										<polyline points="22,6 12,13 2,6" />
+									</svg>
+								</div>
+								<div>
+									<small>E-Mail</small>
+									<strong>
+										<a class="contact-email-link" href="mailto:info@gruenermars.de?subject=Projektanfrage%20Gruener%20Mars">info@gruenermars.de</a>
+									</strong>
+								</div>
+							</div>
+
+							<div class="contact-info-item">
+								<div class="contact-icon">
+									<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+										<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+										<circle cx="12" cy="10" r="3" />
+									</svg>
+								</div>
+								<div>
+									<small>Standort</small>
+									<strong>Haar bei München · Bayern, Deutschland, Kroatien und EU</strong>
+								</div>
+							</div>
+
+							<div class="contact-info-item">
+								<div class="contact-icon">
+									<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+										<circle cx="12" cy="12" r="10" />
+										<polyline points="12 6 12 12 16 14" />
+									</svg>
+								</div>
+								<div>
+									<small>Verfügbarkeit</small>
+									<strong>Nebengewerbe · Projekte nach Vereinbarung</strong>
+								</div>
+							</div>
+
+							<div class="contact-info-item">
+								<div class="contact-icon">
+									<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+										<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+									</svg>
+								</div>
+								<div>
+									<small>GitHub</small>
+									<strong>
+										<a class="contact-email-link" href="https://github.com/gruenermars" target="_blank" rel="noopener noreferrer">github.com/gruenermars</a>
+									</strong>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div>
+						<div class="contact-mode-switch" role="tablist" aria-label="Kontaktmethode wählen">
+							<button type="button" class="mode-btn active" role="tab" aria-selected="true" aria-controls="mode-form" data-mode="mode-form">Formular</button>
+							<button type="button" class="mode-btn" role="tab" aria-selected="false" aria-controls="mode-quick" data-mode="mode-quick">Freitext-Nachricht</button>
+						</div>
+
+						<!-- Mode 1: Structured Form -->
+						<div class="contact-panel active" id="mode-form" role="tabpanel">
+							<form id="contactForm" novalidate>
+								<div class="form-grid">
+									<div class="form-group">
+										<label for="name">Vor- und Nachname *</label>
+										<input type="text" id="name" class="form-control" required placeholder="Max Mustermann" />
+									</div>
+									<div class="form-group">
+										<label for="organization">Organisation oder Betrieb</label>
+										<input type="text" id="organization" class="form-control" placeholder="Institut, Büro oder Betrieb" />
+									</div>
+									<div class="form-group">
+										<label for="email">E-Mail-Adresse *</label>
+										<input type="email" id="email" class="form-control" required placeholder="name@organisation.de" />
+									</div>
+									<div class="form-group">
+										<label for="location">Projektstandort / PLZ</label>
+										<input type="text" id="location" class="form-control" placeholder="85540 Haar" />
+									</div>
+									<div class="form-group full">
+										<label for="service">Leistungsbereich</label>
+										<select id="service" class="form-control">
+											<option value="GIS-Kartierung und Raumanalyse">GIS-Kartierung und Raumanalyse</option>
+											<option value="Umwelt- und Agrardatenanalyse">Umwelt- und Agrardatenanalyse</option>
+											<option value="Felddatenerfassung und digitale Dokumentation">Felddatenerfassung und digitale Dokumentation</option>
+											<option value="Geodatenintegration und Digital Mapping">Geodatenintegration und Digital Mapping</option>
+											<option value="IoT- und Sensordatenvisualisierung">IoT- und Sensordatenvisualisierung</option>
+											<option value="Technische und digitale Projektunterstützung">Technische und digitale Projektunterstützung</option>
+											<option value="Forschungskooperation / Sonstiges">Forschungskooperation / Sonstiges</option>
+										</select>
+									</div>
+									<div class="form-group full">
+										<label for="message">Kurze Projektbeschreibung *</label>
+										<textarea id="message" class="form-control" required placeholder="Fragestellung, Untersuchungsgebiet, vorhandene Daten und gewünschte Ergebnisse..."></textarea>
+									</div>
+									<div class="form-group full">
+										<button type="submit" class="btn btn-primary" style="width: 100%; padding: 13px 20px;">
+											<span>E-Mail-Entwurf erstellen</span>
+										</button>
+									</div>
+								</div>
+								<p class="form-note">Hinweis: Es werden keine Daten an einen Webserver gesendet. Ihre Eingaben werden lokal im Browser als E-Mail-Entwurf (<code>mailto:</code>) für <strong>info@gruenermars.de</strong> vorbereitet.</p>
+								<div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+							</form>
+						</div>
+
+						<!-- Mode 2: Free-text quick message -->
+						<div class="contact-panel" id="mode-quick" role="tabpanel">
+							<form id="quickForm" novalidate>
+								<div class="form-grid">
+									<div class="form-group full">
+										<label for="quickMessage">Alles in einer Nachricht *</label>
+										<textarea id="quickMessage" class="form-control quick-msg-area" required placeholder="Beschreiben Sie frei Ihr Anliegen, den Projektstandort, den Zeitraum sowie Ihre E-Mail oder Telefonnummer. Den genauen Umfang, Datenquellen und nächste Schritte klären wir anschließend gemeinsam."></textarea>
+									</div>
+									<div class="form-group full">
+										<button type="submit" class="btn btn-primary" style="width: 100%; padding: 13px 20px;">
+											<span>E-Mail-Entwurf erstellen</span>
+										</button>
+									</div>
+								</div>
+								<p class="form-note">Hinweis: Die Nachricht wird ausschließlich lokal in Ihrem Browser zusammengestellt, damit Sie sie per E-Mail-Programm senden oder kopieren können.</p>
+								<div class="form-feedback" id="quickFeedback" role="status" aria-live="polite"></div>
+							</form>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<!-- ================= FOOTER ================= -->
+	<footer class="footer">
+		<div class="container">
+			<div class="footer-top">
+				<div>
+					<div class="brand">
+						<svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+							<path d="M4 13V7C4 5.34 5.34 4 7 4H13" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round" />
+							<path d="M27 4H33C34.66 4 36 5.34 36 7V13" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round" />
+							<path d="M36 27V33C36 34.66 34.66 36 33 36H27" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round" />
+							<path d="M13 36H7C5.34 36 4 34.66 4 33V27" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round" />
+							<circle cx="20" cy="20" r="8.5" fill="#059669" />
+							<circle cx="29" cy="11" r="2.4" fill="#E05A3A" />
+						</svg>
+						<div class="brand-text">
+							<span class="brand-name">Gruener Mars</span>
+							<span class="brand-sub">Geospatial und Digital Field Services</span>
+						</div>
+					</div>
+					<p class="footer-motto">Raumdaten. Feldarbeit. Digitale Lösungen.</p>
+				</div>
+
+				<div class="footer-links">
+					<a href="#services">Leistungen</a>
+					<a href="#projects">Projekte</a>
+					<a href="/methodik/">Methodik</a>
+					<a href="https://github.com/gruenermars" target="_blank" rel="noopener noreferrer">GitHub</a>
+					<button type="button" data-legal="impressum">Impressum</button>
+					<button type="button" data-legal="datenschutz">Datenschutz</button>
+				</div>
+			</div>
+
+			<div class="footer-bottom">
+				<span>© 2026 Gruener Mars — Geospatial und Digital Field Services.</span>
+				<span class="mono">HAAR · MÜNCHEN // GEOSPATIAL STUDIO</span>
+			</div>
+		</div>
+	</footer>
+
+	<!-- ================= LEGAL MODAL (Impressum / Datenschutz) ================= -->
+	<div class="modal-backdrop" id="legalModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+		<div class="modal-box">
+			<div class="modal-header">
+				<h3 id="modalTitle">Impressum</h3>
+				<div class="modal-header-actions">
+					<a id="modalPageLink" href="/impressum/" class="btn btn-secondary btn-sm">Als Seite öffnen</a>
+					<button type="button" class="modal-close" id="modalCloseBtn" aria-label="Dialog schließen">×</button>
+				</div>
+			</div>
+			<div class="modal-body" id="modalBody"></div>
+		</div>
+	</div>
+
+	<script
+		define:vars={{
+			impressumTitle,
+			impressumHtml,
+			datenschutzTitle,
+			datenschutzHtml,
+		}}
+	>
+		// 1. Mobile Navigation Toggle
+		const mobileToggle = document.getElementById('mobileToggle');
+		const navLinks = document.getElementById('navLinks');
+		if (mobileToggle) {
+			if (navLinks) {
+				mobileToggle.addEventListener('click', () => {
+					const isOpen = navLinks.classList.toggle('mobile-open');
+					mobileToggle.setAttribute('aria-expanded', String(isOpen));
+				});
+				navLinks.querySelectorAll('a').forEach((link) => {
+					link.addEventListener('click', () => {
+						navLinks.classList.remove('mobile-open');
+						mobileToggle.setAttribute('aria-expanded', 'false');
+					});
+				});
+			}
+		}
+
+		// 2. Projects / Case Studies Tabs
+		const tabBtns = document.querySelectorAll('.tab-btn');
+		const tabPanels = document.querySelectorAll('.tab-panel');
+		tabBtns.forEach((btn) => {
+			btn.addEventListener('click', () => {
+				tabBtns.forEach((b) => {
+					b.classList.remove('active');
+					b.setAttribute('aria-selected', 'false');
+				});
+				tabPanels.forEach((p) => p.classList.remove('active'));
+				btn.classList.add('active');
+				btn.setAttribute('aria-selected', 'true');
+				const target = document.getElementById(btn.getAttribute('data-tab') || '');
+				if (target) target.classList.add('active');
+			});
+		});
+
+		// 3. Scroll Reveal Animation
+		const revealEls = document.querySelectorAll('.reveal');
+		if ('IntersectionObserver' in window) {
+			const observer = new IntersectionObserver(
+				(entries) => {
+					entries.forEach((entry) => {
+						if (entry.isIntersecting) {
+							entry.target.classList.add('visible');
+							observer.unobserve(entry.target);
+						}
+					});
+				},
+				{ threshold: 0.1 }
+			);
+			revealEls.forEach((el) => observer.observe(el));
+		} else {
+			revealEls.forEach((el) => el.classList.add('visible'));
+		}
+
+		// 4. Contact Mode Switcher and local mailto: generator
+		const modeBtns = document.querySelectorAll('.mode-btn');
+		const contactPanels = document.querySelectorAll('.contact-panel');
+		modeBtns.forEach((btn) => {
+			btn.addEventListener('click', () => {
+				modeBtns.forEach((b) => {
+					b.classList.remove('active');
+					b.setAttribute('aria-selected', 'false');
+				});
+				contactPanels.forEach((p) => p.classList.remove('active'));
+				btn.classList.add('active');
+				btn.setAttribute('aria-selected', 'true');
+				const target = document.getElementById(btn.getAttribute('data-mode') || '');
+				if (target) target.classList.add('active');
+			});
+		});
+
+		function renderError(container, text) {
+			container.style.display = 'block';
+			container.classList.add('is-error');
+			container.textContent = text;
+		}
+
+		function renderMailDraft(container, subject, body) {
+			const mailtoHref =
+				'mailto:info@gruenermars.de?subject=' +
+				encodeURIComponent(subject) +
+				String.fromCharCode(38) +
+				'body=' +
+				encodeURIComponent(body);
+
+			container.style.display = 'block';
+			container.classList.remove('is-error');
+			container.innerHTML = '';
+
+			const intro = document.createElement('div');
+			intro.textContent =
+				'Ihr E-Mail-Entwurf wurde lokal im Browser vorbereitet. Öffnen Sie ihn direkt in Ihrem E-Mail-Programm oder kopieren Sie den Text manuell:';
+			container.appendChild(intro);
+
+			const actions = document.createElement('div');
+			actions.className = 'feedback-actions';
+
+			const mailLink = document.createElement('a');
+			mailLink.href = mailtoHref;
+			mailLink.className = 'btn btn-primary btn-sm';
+			mailLink.textContent = 'Im E-Mail-Programm öffnen';
+			actions.appendChild(mailLink);
+
+			const copyBtn = document.createElement('button');
+			copyBtn.type = 'button';
+			copyBtn.className = 'btn btn-secondary btn-sm';
+			copyBtn.textContent = 'Text kopieren';
+			copyBtn.addEventListener('click', async () => {
+				const fullText = 'An: info@gruenermars.de\nBetreff: ' + subject + '\n\n' + body;
+				try {
+					await navigator.clipboard.writeText(fullText);
+					copyBtn.textContent = 'Kopiert!';
+				} catch {
+					copyBtn.textContent = 'Bitte manuell markieren';
+				}
+				setTimeout(() => {
+					copyBtn.textContent = 'Text kopieren';
+				}, 2500);
+			});
+			actions.appendChild(copyBtn);
+
+			container.appendChild(actions);
+
+			const preview = document.createElement('pre');
+			preview.className = 'feedback-preview';
+			preview.textContent = 'Betreff: ' + subject + '\n\n' + body;
+			container.appendChild(preview);
+		}
+
+		const contactForm = document.getElementById('contactForm');
+		const formFeedback = document.getElementById('formFeedback');
+		if (contactForm) {
+			if (formFeedback) {
+				contactForm.addEventListener('submit', (e) => {
+					e.preventDefault();
+					const name = document.getElementById('name').value.trim();
+					const organization = document.getElementById('organization').value.trim();
+					const email = document.getElementById('email').value.trim();
+					const location = document.getElementById('location').value.trim();
+					const service = document.getElementById('service').value;
+					const message = document.getElementById('message').value.trim();
+
+					let missing = false;
+					if (!name) missing = true;
+					if (!email) missing = true;
+					if (!message) missing = true;
+					if (missing) {
+						renderError(
+							formFeedback,
+							'Bitte füllen Sie alle Pflichtfelder aus (Name, E-Mail-Adresse und kurze Projektbeschreibung).'
+						);
+						return;
+					}
+
+					const subject = 'Projektanfrage: ' + service + ' (' + name + ')';
+					const lines = [
+						'Guten Tag,',
+						'',
+						'über gruenermars.github.io sende ich folgende Projektanfrage:',
+						'',
+						'Name: ' + name,
+						'Organisation: ' + (organization || 'nicht angegeben'),
+						'E-Mail: ' + email,
+						'Standort / PLZ: ' + (location || 'nicht angegeben'),
+						'Leistungsbereich: ' + service,
+						'',
+						'Projektbeschreibung:',
+						message,
+					];
+					renderMailDraft(formFeedback, subject, lines.join('\n'));
+				});
+			}
+		}
+
+		const quickForm = document.getElementById('quickForm');
+		const quickFeedback = document.getElementById('quickFeedback');
+		if (quickForm) {
+			if (quickFeedback) {
+				quickForm.addEventListener('submit', (e) => {
+					e.preventDefault();
+					const quickMessage = document.getElementById('quickMessage').value.trim();
+					if (!quickMessage) {
+						renderError(
+							quickFeedback,
+							'Bitte geben Sie eine kurze Nachricht sowie Ihre Kontaktdaten ein.'
+						);
+						return;
+					}
+					const subject = 'Freitext-Anfrage über Gruener Mars';
+					const body =
+						'Guten Tag,\n\nfolgende Anfrage sende ich über gruenermars.github.io:\n\n' +
+						quickMessage;
+					renderMailDraft(quickFeedback, subject, body);
+				});
+			}
+		}
+
+		// 5. Legal Modal (Impressum / Datenschutz)
+		const legalModal = document.getElementById('legalModal');
+		const modalTitle = document.getElementById('modalTitle');
+		const modalBody = document.getElementById('modalBody');
+		const modalPageLink = document.getElementById('modalPageLink');
+		const modalCloseBtn = document.getElementById('modalCloseBtn');
+
+		function openLegal(type) {
+			if (!legalModal) return;
+			if (type === 'impressum') {
+				modalTitle.textContent = impressumTitle;
+				modalBody.innerHTML = impressumHtml;
+				modalPageLink.setAttribute('href', '/impressum/');
+			} else {
+				modalTitle.textContent = datenschutzTitle;
+				modalBody.innerHTML = datenschutzHtml;
+				modalPageLink.setAttribute('href', '/datenschutz/');
+			}
+			legalModal.classList.add('open');
+			legalModal.setAttribute('aria-hidden', 'false');
+		}
+
+		function closeLegal() {
+			if (!legalModal) return;
+			legalModal.classList.remove('open');
+			legalModal.setAttribute('aria-hidden', 'true');
+		}
+
+		document.querySelectorAll('[data-legal]').forEach((btn) => {
+			btn.addEventListener('click', () => openLegal(btn.getAttribute('data-legal')));
+		});
+
+		if (modalCloseBtn) {
+			modalCloseBtn.addEventListener('click', closeLegal);
+		}
+		if (legalModal) {
+			legalModal.addEventListener('click', (e) => {
+				if (e.target === legalModal) closeLegal();
+			});
+		}
+		document.addEventListener('keydown', (e) => {
+			if (e.key === 'Escape') closeLegal();
+		});
+	</script>
+</BaseLayout>
