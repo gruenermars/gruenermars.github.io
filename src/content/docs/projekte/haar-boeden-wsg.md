@@ -26,5 +26,5 @@ Im Südosten des Gemeindegebiets (Richtung Grasbrunn) reicht ein festgesetztes *
 
 ## Datenquellen
 
-* **ALKIS** (Verwaltungsgebiete & Tatsächliche Nutzung): Bayerische Vermessungsverwaltung (CC BY 4.0)
-* **ÜBK 25 & Trinkwasserschutzgebiete (WSG):** Bayerisches Landesamt für Umwelt (LfU)
+* **ALKIS** (Verwaltungsgebiete und Tatsächliche Nutzung): Bayerische Vermessungsverwaltung (CC BY 4.0)
+* **ÜBK 25 und Trinkwasserschutzgebiete (WSG):** Bayerisches Landesamt für Umwelt (LfU)
