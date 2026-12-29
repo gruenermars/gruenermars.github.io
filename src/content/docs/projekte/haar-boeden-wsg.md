@@ -7,7 +7,7 @@ description: Räumliche Übersicht der Bodentypen (ÜBK 25) und Trinkwasserschut
 
 Diese Karte verknüpft die landwirtschaftlichen Nutzflächen der Stadt Haar (Ackerland, Baumschule, Grünland) mit der **Übersichtsbodenkarte 1:25.000 (ÜBK 25)** sowie den **Trinkwasserschutzgebieten (WSG)** in der Münchner Schotterebene. Alle Daten wurden in QGIS im amtlichen Koordinatensystem **ETRS89 / UTM zone 32N (EPSG:25832)** aufbereitet.
 
-![Stadt Haar – Böden und Wasserschutzgebiete](/projekte/haar-boeden-wsg/haar_boeden_wsg.jpg)
+![Stadt Haar – Böden und Wasserschutzgebiete](/projekte/haar-boeden-wsg/haar_boeden_wsg.png)
 
 [PDF-Karte herunterladen](/projekte/haar-boeden-wsg/haar_boeden_wsg.pdf)
 
