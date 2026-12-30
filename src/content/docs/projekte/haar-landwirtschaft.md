@@ -18,7 +18,7 @@ Diese Analyse bietet eine räumliche und statistische Übersicht der landwirtsch
   title="Interaktive Karte – Landwirtschaftliche Flächen der Stadt Haar"
   width="100%"
   height="550"
-  style="border: 1px solid #d0d7de; border-radius: 6px;"
+  style="width: 100%; height: 550px; border: 1px solid #d0d7de; border-radius: 6px;"
 ></iframe>
 
 <a href="/projekte/haar-landwirtschaft/webmap/index.html" target="_blank" rel="noopener noreferrer">Interaktive Karte im Vollbild öffnen</a>
